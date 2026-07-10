@@ -1,0 +1,13 @@
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+
+# Python
+scraper/.venv/
+scraper/__pycache__/
+scraper/.env
+scraper/serviceAccountKey.json
+
+# Sistema
+.DS_Store

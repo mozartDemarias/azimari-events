@@ -1,0 +1,10 @@
+# Dependências do motor de extração AZIMARI
+firebase-admin>=6.5.0
+python-dotenv>=1.0.1
+
+# Escolha UMA das opções de LLM abaixo (ou mantenha as duas se quiser trocar facilmente):
+google-genai>=0.5.0        # SDK oficial do Google GenAI (Gemini)
+openai>=1.35.0              # SDK da OpenAI (GPT-4o / GPT-4o-mini etc.)
+
+# Cliente HTTP usado para chamar a API do Apify (quando sair do mock)
+requests>=2.32.0
